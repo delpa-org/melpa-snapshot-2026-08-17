@@ -1,0 +1,14 @@
+
+ • Building package ivy-clojuredocs
+From https://github.com/wandersoncferreira/ivy-clojuredocs
+Updating /mnt/store/melpa/working/ivy-clojuredocs/
+Checking out 8b6de19b3578c72d2b88f898e2290d94c04350f9
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ivy-clojuredocs/
+  to /tmp/ivy-clojuredocs-Nb30Es/ivy-clojuredocs-20201129.2355/
+    ivy-clojuredocs.el -> ivy-clojuredocs.el
+Created ivy-clojuredocs-20201129.2355.tar containing:
+  ivy-clojuredocs-20201129.2355/
+  ivy-clojuredocs-20201129.2355/ivy-clojuredocs-pkg.el
+  ivy-clojuredocs-20201129.2355/ivy-clojuredocs.el
+Built ivy-clojuredocs in 4.531s, finished at 2026-08-16T20:37:53+0000

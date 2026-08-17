@@ -1,0 +1,14 @@
+
+ • Building package simple-call-tree
+From https://github.com/vapniks/simple-call-tree
+Updating /mnt/store/melpa/working/simple-call-tree/
+Checking out a3c3c07461a06f41875fddad96daaf2e533ca147
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/simple-call-tree/
+  to /tmp/simple-call-tree-1Y2SbR/simple-call-tree-20260813.1859/
+    simple-call-tree.el -> simple-call-tree.el
+Created simple-call-tree-20260813.1859.tar containing:
+  simple-call-tree-20260813.1859/
+  simple-call-tree-20260813.1859/simple-call-tree-pkg.el
+  simple-call-tree-20260813.1859/simple-call-tree.el
+Built simple-call-tree in 9.666s, finished at 2026-08-16T21:14:13+0000

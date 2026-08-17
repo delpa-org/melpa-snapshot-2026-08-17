@@ -1,0 +1,14 @@
+
+ • Building package mlscroll
+From https://github.com/jdtsmith/mlscroll
+Updating /mnt/store/melpa/working/mlscroll/
+Checking out 5a7cfed411cc5f8d8894dcbd989fd5c81ebcf8a8
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/mlscroll/
+  to /tmp/mlscroll-Qcwgcl/mlscroll-20260720.1621/
+    mlscroll.el -> mlscroll.el
+Created mlscroll-20260720.1621.tar containing:
+  mlscroll-20260720.1621/
+  mlscroll-20260720.1621/mlscroll-pkg.el
+  mlscroll-20260720.1621/mlscroll.el
+Built mlscroll in 4.335s, finished at 2026-08-16T20:49:11+0000

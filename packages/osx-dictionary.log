@@ -1,0 +1,16 @@
+
+ • Building package osx-dictionary
+From https://github.com/xuchunyang/osx-dictionary.el
+Updating /mnt/store/melpa/working/osx-dictionary/
+Checking out 8e6897844c4d6ff6039b31569058273632afea16
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/osx-dictionary/
+  to /tmp/osx-dictionary-C0Yjaw/osx-dictionary-20260520.1154/
+    osx-dictionary.el -> osx-dictionary.el
+    osx-dictionary.m -> osx-dictionary.m
+Created osx-dictionary-20260520.1154.tar containing:
+  osx-dictionary-20260520.1154/
+  osx-dictionary-20260520.1154/osx-dictionary-pkg.el
+  osx-dictionary-20260520.1154/osx-dictionary.el
+  osx-dictionary-20260520.1154/osx-dictionary.m
+Built osx-dictionary in 5.719s, finished at 2026-08-16T21:00:29+0000

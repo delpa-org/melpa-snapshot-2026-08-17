@@ -1,0 +1,14 @@
+
+ • Building package ag
+From https://github.com/Wilfred/ag.el
+Updating /mnt/store/melpa/working/ag/
+Checking out ed7e32064f92f1315cecbfc43f120bbc7508672c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ag/
+  to /tmp/ag-m9Es1W/ag-20201031.2202/
+    ag.el -> ag.el
+Created ag-20201031.2202.tar containing:
+  ag-20201031.2202/
+  ag-20201031.2202/ag-pkg.el
+  ag-20201031.2202/ag.el
+Built ag in 3.568s, finished at 2026-08-16T19:51:12+0000

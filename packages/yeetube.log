@@ -1,0 +1,28 @@
+
+ • Building package yeetube
+From https://git.thanosapollo.org/yeetube
+Updating /mnt/store/melpa/working/yeetube/
+Checking out f26e5db739af35c99d44607ef0fe992bf69bb8dd
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/yeetube/
+  to /tmp/yeetube-e68OH3/yeetube-20260804.953/
+    yeetube-backend.el -> yeetube-backend.el
+    yeetube-download.el -> yeetube-download.el
+    yeetube-mpv.el -> yeetube-mpv.el
+    yeetube-ol.el -> yeetube-ol.el
+    yeetube-scraper.el -> yeetube-scraper.el
+    yeetube-ui.el -> yeetube-ui.el
+    yeetube-youtube.el -> yeetube-youtube.el
+    yeetube.el -> yeetube.el
+Created yeetube-20260804.953.tar containing:
+  yeetube-20260804.953/
+  yeetube-20260804.953/yeetube-backend.el
+  yeetube-20260804.953/yeetube-download.el
+  yeetube-20260804.953/yeetube-mpv.el
+  yeetube-20260804.953/yeetube-ol.el
+  yeetube-20260804.953/yeetube-pkg.el
+  yeetube-20260804.953/yeetube-scraper.el
+  yeetube-20260804.953/yeetube-ui.el
+  yeetube-20260804.953/yeetube-youtube.el
+  yeetube-20260804.953/yeetube.el
+Built yeetube in 5.747s, finished at 2026-08-16T21:29:19+0000

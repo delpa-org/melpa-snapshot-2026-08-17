@@ -1,0 +1,14 @@
+
+ • Building package helm-raindrop
+From https://github.com/masutaka/emacs-helm-raindrop
+Updating /mnt/store/melpa/working/helm-raindrop/
+Checking out 4bd33fb9c525052865976d1ab440d8492754307d
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/helm-raindrop/
+  to /tmp/helm-raindrop-zluWH4/helm-raindrop-20260816.854/
+    helm-raindrop.el -> helm-raindrop.el
+Created helm-raindrop-20260816.854.tar containing:
+  helm-raindrop-20260816.854/
+  helm-raindrop-20260816.854/helm-raindrop-pkg.el
+  helm-raindrop-20260816.854/helm-raindrop.el
+Built helm-raindrop in 3.408s, finished at 2026-08-16T20:33:11+0000

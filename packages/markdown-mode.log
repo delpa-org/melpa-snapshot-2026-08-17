@@ -1,0 +1,14 @@
+
+ • Building package markdown-mode
+From https://github.com/jrblevin/markdown-mode
+Updating /mnt/store/melpa/working/markdown-mode/
+Checking out f441e8bc9951e73b12c61e9198658488dd8e86e1
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/markdown-mode/
+  to /tmp/markdown-mode-J2FL3H/markdown-mode-20260722.40/
+    markdown-mode.el -> markdown-mode.el
+Created markdown-mode-20260722.40.tar containing:
+  markdown-mode-20260722.40/
+  markdown-mode-20260722.40/markdown-mode-pkg.el
+  markdown-mode-20260722.40/markdown-mode.el
+Built markdown-mode in 4.453s, finished at 2026-08-16T20:47:19+0000

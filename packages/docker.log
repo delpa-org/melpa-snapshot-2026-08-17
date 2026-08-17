@@ -1,0 +1,36 @@
+
+ • Building package docker
+From https://github.com/Silex/docker.el
+Updating /mnt/store/melpa/working/docker/
+Checking out 8a51aee19a7931bc16aa63cf076b109cdd6a1c62
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/docker/
+  to /tmp/docker-TBipwp/docker-20260803.930/
+    docker-compose.el -> docker-compose.el
+    docker-container.el -> docker-container.el
+    docker-context.el -> docker-context.el
+    docker-core.el -> docker-core.el
+    docker-faces.el -> docker-faces.el
+    docker-group.el -> docker-group.el
+    docker-image.el -> docker-image.el
+    docker-network.el -> docker-network.el
+    docker-process.el -> docker-process.el
+    docker-utils.el -> docker-utils.el
+    docker-volume.el -> docker-volume.el
+    docker.el -> docker.el
+Created docker-20260803.930.tar containing:
+  docker-20260803.930/
+  docker-20260803.930/docker-compose.el
+  docker-20260803.930/docker-container.el
+  docker-20260803.930/docker-context.el
+  docker-20260803.930/docker-core.el
+  docker-20260803.930/docker-faces.el
+  docker-20260803.930/docker-group.el
+  docker-20260803.930/docker-image.el
+  docker-20260803.930/docker-network.el
+  docker-20260803.930/docker-pkg.el
+  docker-20260803.930/docker-process.el
+  docker-20260803.930/docker-utils.el
+  docker-20260803.930/docker-volume.el
+  docker-20260803.930/docker.el
+Built docker in 7.270s, finished at 2026-08-16T20:10:17+0000

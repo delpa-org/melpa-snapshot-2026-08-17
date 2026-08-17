@@ -1,0 +1,22 @@
+
+ • Building package moe-theme
+From https://github.com/kuanyui/moe-theme.el
+Updating /mnt/store/melpa/working/moe-theme/
+Checking out d091865eeb97b0894e6517137dc0544560bc57fb
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/moe-theme/
+  to /tmp/moe-theme-0hKEWG/moe-theme-20260811.1919/
+    moe-dark-theme.el -> moe-dark-theme.el
+    moe-light-theme.el -> moe-light-theme.el
+    moe-theme-flavours.el -> moe-theme-flavours.el
+    moe-theme-switcher.el -> moe-theme-switcher.el
+    moe-theme.el -> moe-theme.el
+Created moe-theme-20260811.1919.tar containing:
+  moe-theme-20260811.1919/
+  moe-theme-20260811.1919/moe-dark-theme.el
+  moe-theme-20260811.1919/moe-light-theme.el
+  moe-theme-20260811.1919/moe-theme-flavours.el
+  moe-theme-20260811.1919/moe-theme-pkg.el
+  moe-theme-20260811.1919/moe-theme-switcher.el
+  moe-theme-20260811.1919/moe-theme.el
+Built moe-theme in 3.563s, finished at 2026-08-16T20:49:34+0000

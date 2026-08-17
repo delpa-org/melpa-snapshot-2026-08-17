@@ -1,0 +1,21 @@
+
+ • Building package denote-explore
+From https://github.com/pprevos/denote-explore
+Updating /mnt/store/melpa/working/denote-explore/
+Checking out bd442d761d0ce6efe5cd3b7ce4806a86a49cf8a9
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/denote-explore/
+  to /tmp/denote-explore-0jMuj2/denote-explore-20260719.936/
+    denote-explore.el -> denote-explore.el
+    denote-explore.info -> denote-explore.info
+    denote-explore.texi -> denote-explore.texi
+    denote-explore-network.html -> denote-explore-network.html
+Generating denote-explore.info
+Created denote-explore-20260719.936.tar containing:
+  denote-explore-20260719.936/
+  denote-explore-20260719.936/denote-explore-network.html
+  denote-explore-20260719.936/denote-explore-pkg.el
+  denote-explore-20260719.936/denote-explore.el
+  denote-explore-20260719.936/denote-explore.info
+  denote-explore-20260719.936/dir
+Built denote-explore in 6.217s, finished at 2026-08-16T20:07:34+0000

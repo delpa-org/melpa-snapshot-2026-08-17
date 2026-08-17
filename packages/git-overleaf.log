@@ -1,0 +1,28 @@
+
+ • Building package git-overleaf
+From https://github.com/Jamie-Cui/git-overleaf.el
+Updating /mnt/store/melpa/working/git-overleaf/
+Checking out bb0f38d83140a4816e0b7b4728416799311a182c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/git-overleaf/
+  to /tmp/git-overleaf-KQ8FLC/git-overleaf-20260816.1318/
+    git-overleaf-auth.el -> git-overleaf-auth.el
+    git-overleaf-core.el -> git-overleaf-core.el
+    git-overleaf-firefox.el -> git-overleaf-firefox.el
+    git-overleaf-http.el -> git-overleaf-http.el
+    git-overleaf-log.el -> git-overleaf-log.el
+    git-overleaf-magit.el -> git-overleaf-magit.el
+    git-overleaf-sync.el -> git-overleaf-sync.el
+    git-overleaf.el -> git-overleaf.el
+Created git-overleaf-20260816.1318.tar containing:
+  git-overleaf-20260816.1318/
+  git-overleaf-20260816.1318/git-overleaf-auth.el
+  git-overleaf-20260816.1318/git-overleaf-core.el
+  git-overleaf-20260816.1318/git-overleaf-firefox.el
+  git-overleaf-20260816.1318/git-overleaf-http.el
+  git-overleaf-20260816.1318/git-overleaf-log.el
+  git-overleaf-20260816.1318/git-overleaf-magit.el
+  git-overleaf-20260816.1318/git-overleaf-pkg.el
+  git-overleaf-20260816.1318/git-overleaf-sync.el
+  git-overleaf-20260816.1318/git-overleaf.el
+Built git-overleaf in 4.101s, finished at 2026-08-16T20:27:06+0000
